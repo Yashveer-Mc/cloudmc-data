@@ -1,0 +1,43 @@
+name: Update leaderboard
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: leaderboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install paramiko
+
+      - name: Export leaderboard from the server
+        env:
+          SFTP_HOST: ${{ secrets.SFTP_HOST }}
+          SFTP_PORT: ${{ secrets.SFTP_PORT }}
+          SFTP_USER: ${{ secrets.SFTP_USER }}
+          SFTP_PASS: ${{ secrets.SFTP_PASS }}
+          WORLD_DIR: ${{ vars.WORLD_DIR }}
+          KILLS_MODE: ${{ vars.KILLS_MODE }}
+          EXCLUDE_NAMES: ${{ vars.EXCLUDE_NAMES }}
+        run: python export_leaderboard.py
+
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add leaderboard.json
+          git diff --cached --quiet || (git commit -m "Update leaderboard" && git push)
