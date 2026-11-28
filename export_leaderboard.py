@@ -18,7 +18,10 @@ Settings come from environment variables (GitHub Secrets / Variables):
 Test on your own PC against a copy of the server folder:
   python export_leaderboard.py --local /path/to/server_folder
 """
-import argparse, datetime, json, os, re, sys
+import argparse, datetime, json, os, re, socket, sys, time
+
+try: sys.stdout.reconfigure(line_buffering=True)
+except Exception: pass
 
 OUTPUT = 'leaderboard.json'
 TOP_N = 25
@@ -43,13 +46,30 @@ class LocalFS:
 class SftpFS:
     def __init__(self):
         import paramiko
-        host = os.environ.get('SFTP_HOST'); user = os.environ.get('SFTP_USER'); pw = os.environ.get('SFTP_PASS')
+        host = (os.environ.get('SFTP_HOST') or '').strip()
+        user = (os.environ.get('SFTP_USER') or '').strip()
+        pw = os.environ.get('SFTP_PASS') or ''
         port = int(os.environ.get('SFTP_PORT') or 2022)
         if not (host and user and pw):
             sys.exit('Missing SFTP_HOST / SFTP_USER / SFTP_PASS settings.')
-        self.t = paramiko.Transport((host, port))
-        self.t.connect(username=user, password=pw)
+        print('Connecting to', host + ':' + str(port), 'as', user, '...')
+        try:
+            sock = socket.create_connection((host, port), timeout=20)
+        except OSError as ex:
+            sys.exit('CONNECTION FAILED: could not reach ' + host + ':' + str(port) +
+                     ' (' + str(ex) + '). The host may be blocking GitHub, or the address/port is wrong.')
+        try:
+            self.t = paramiko.Transport(sock)
+            self.t.banner_timeout = 20
+            self.t.auth_timeout = 20
+            self.t.connect(username=user, password=pw)
+        except paramiko.AuthenticationException:
+            sys.exit('LOGIN FAILED: wrong SFTP username or password.')
+        except Exception as ex:
+            sys.exit('SFTP handshake failed: ' + str(ex))
         self.sftp = paramiko.SFTPClient.from_transport(self.t)
+        self.sftp.get_channel().settimeout(30)
+        print('Connected.')
     def listdir(self, path):
         try: return self.sftp.listdir(path)
         except IOError: return []
@@ -60,7 +80,8 @@ class SftpFS:
                 return f.read()
         except IOError: return None
     def close(self):
-        self.sftp.close(); self.t.close()
+        try: self.sftp.close(); self.t.close()
+        except Exception: pass
 
 
 def load_names(fs):
@@ -101,7 +122,8 @@ def build(fs):
     eco = {}
     eco_files = [f for f in fs.listdir(ESSENTIALS_DIR) if f.endswith('.yml')]
     print('EssentialsX files found:', len(eco_files))
-    for f in eco_files:
+    for i, f in enumerate(eco_files):
+        if i and i % 50 == 0: print('  money files read:', i, '/', len(eco_files))
         uuid = f[:-4].lower()
         raw = fs.read(ESSENTIALS_DIR + '/' + f)
         if not raw: continue
@@ -115,7 +137,8 @@ def build(fs):
 
     stat_files = [f for f in fs.listdir(WORLD_DIR + '/stats') if f.endswith('.json')]
     print('Stat files found:', len(stat_files))
-    for f in stat_files:
+    for i, f in enumerate(stat_files):
+        if i and i % 50 == 0: print('  stat files read:', i, '/', len(stat_files))
         uuid = f[:-5].lower()
         raw = fs.read(WORLD_DIR + '/stats/' + f)
         if not raw: continue
