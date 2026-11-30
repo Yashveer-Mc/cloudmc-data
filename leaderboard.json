@@ -1,21 +1,21 @@
 {
- "updated": "2026-11-30T10:48:15Z",
+ "updated": "2026-11-30T23:53:47Z",
  "economytop": [
   {
    "name": "Mavrity_",
    "value": 11172840384.02
   },
   {
+   "name": "Ryomen_sukuna",
+   "value": 652538553.82
+  },
+  {
    "name": "ZxDhruvGG",
-   "value": 304595379.85
+   "value": 305744609.85
   },
   {
    "name": "Abdullah5378",
-   "value": 137770098.88
-  },
-  {
-   "name": "Ryomen_sukuna",
-   "value": 71162763.82
+   "value": 125043671.88
   },
   {
    "name": "WHITE_EYE_0",
@@ -43,7 +43,7 @@
   },
   {
    "name": "SENPAI_BOYS",
-   "value": 6871158.5
+   "value": 6821889.0
   },
   {
    "name": "SilentMxodz_",
@@ -94,12 +94,12 @@
    "value": 249000.0
   },
   {
-   "name": "AYAN69",
-   "value": 232155.0
-  },
-  {
    "name": "Tanishk_xD",
    "value": 147300.0
+  },
+  {
+   "name": "AYAN69",
+   "value": 130855.0
   }
  ],
  "playtime": [
@@ -113,15 +113,15 @@
   },
   {
    "name": "Ryomen_sukuna",
-   "value": 198712
+   "value": 217108
   },
   {
    "name": "ZxDhruvGG",
-   "value": 170058
+   "value": 174130
   },
   {
    "name": "Abdullah5378",
-   "value": 136260
+   "value": 143956
   },
   {
    "name": "WHITE_EYE_0",
@@ -136,16 +136,16 @@
    "value": 85547
   },
   {
+   "name": "HASHMI09",
+   "value": 49359
+  },
+  {
    "name": ".NotRocket9219",
    "value": 49077
   },
   {
    "name": "qRogue",
-   "value": 48958
-  },
-  {
-   "name": "HASHMI09",
-   "value": 48188
+   "value": 48968
   },
   {
    "name": "LumixFlow",
@@ -157,15 +157,15 @@
   },
   {
    "name": "arav_plays777",
-   "value": 27469
-  },
-  {
-   "name": "SomanshBhai",
-   "value": 25033
+   "value": 27714
   },
   {
    "name": "AYAN69",
-   "value": 23822
+   "value": 25729
+  },
+  {
+   "name": "SomanshBhai",
+   "value": 25070
   },
   {
    "name": "AMXCraft",
@@ -177,7 +177,7 @@
   },
   {
    "name": "ITZLUFFYXD",
-   "value": 20250
+   "value": 20319
   },
   {
    "name": "Vexuno_",
@@ -200,8 +200,8 @@
    "value": 11945
   },
   {
-   "name": "BLACK777000",
-   "value": 10676
+   "name": "InSaNe",
+   "value": 11263
   }
  ],
  "kills": [
@@ -230,16 +230,20 @@
    "value": 17
   },
   {
+   "name": "ZxDhruvGG",
+   "value": 14
+  },
+  {
    "name": ".NotRocket9219",
    "value": 13
   },
   {
-   "name": "ZxDhruvGG",
-   "value": 12
-  },
-  {
    "name": "parvsensi",
    "value": 11
+  },
+  {
+   "name": "XyrussXX",
+   "value": 6
   },
   {
    "name": "Taashvi007",
