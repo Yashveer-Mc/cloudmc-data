@@ -1,33 +1,37 @@
 {
- "updated": "2026-12-01T12:27:50Z",
+ "updated": "2026-12-02T11:08:39Z",
  "economytop": [
   {
    "name": "Mavrity_",
-   "value": 11172840384.02
+   "value": 13937433162.52
   },
   {
    "name": "Ryomen_sukuna",
-   "value": 652538553.82
+   "value": 305927322.82
   },
   {
-   "name": "ZxDhruvGG",
-   "value": 306668309.85
+   "name": "kira292987",
+   "value": 277276800.0
   },
   {
    "name": "Abdullah5378",
-   "value": 117566721.88
+   "value": 103533019.36
+  },
+  {
+   "name": "Tanishk_xD",
+   "value": 48548106.0
   },
   {
    "name": "WHITE_EYE_0",
-   "value": 18263135.0
+   "value": 18103135.0
   },
   {
    "name": "qRogue",
-   "value": 15429370.0
+   "value": 15354470.0
   },
   {
    "name": "InfernoXyt",
-   "value": 11896106.2
+   "value": 13850953.8
   },
   {
    "name": "ITZLUFFYXD",
@@ -46,8 +50,16 @@
    "value": 6821889.0
   },
   {
+   "name": "Aarti",
+   "value": 5013824.0
+  },
+  {
    "name": "SilentMxodz_",
    "value": 4569734.5
+  },
+  {
+   "name": "ZxDhruvGG",
+   "value": 4384182.35
   },
   {
    "name": "Mrinmoy_Xd",
@@ -83,61 +95,49 @@
   },
   {
    "name": "arav_plays777",
-   "value": 923690.0
+   "value": 707190.0
   },
   {
    "name": "HASHMI09",
    "value": 362455.0
-  },
-  {
-   "name": "BLACK777000",
-   "value": 249000.0
-  },
-  {
-   "name": "Tanishk_xD",
-   "value": 147300.0
-  },
-  {
-   "name": "AYAN69",
-   "value": 130855.0
   }
  ],
  "playtime": [
   {
    "name": "Mavrity_",
-   "value": 497604
+   "value": 526488
   },
   {
    "name": "Tanishk_xD",
-   "value": 261731
+   "value": 262272
   },
   {
    "name": "Ryomen_sukuna",
-   "value": 217108
-  },
-  {
-   "name": "ZxDhruvGG",
-   "value": 178879
+   "value": 253789
   },
   {
    "name": "Abdullah5378",
-   "value": 158794
+   "value": 197570
+  },
+  {
+   "name": "ZxDhruvGG",
+   "value": 181296
   },
   {
    "name": "WHITE_EYE_0",
-   "value": 98903
-  },
-  {
-   "name": "NIRAV_X_PVP",
-   "value": 86629
+   "value": 99437
   },
   {
    "name": "InfernoXyt",
-   "value": 85547
+   "value": 87357
+  },
+  {
+   "name": "NIRAV_X_PVP",
+   "value": 87202
   },
   {
    "name": "qRogue",
-   "value": 50308
+   "value": 51146
   },
   {
    "name": "HASHMI09",
@@ -152,12 +152,16 @@
    "value": 34946
   },
   {
-   "name": "Mrinmoy_Xd",
-   "value": 29049
+   "name": "arav_plays777",
+   "value": 30468
   },
   {
-   "name": "arav_plays777",
-   "value": 28938
+   "name": "Mrinmoy_Xd",
+   "value": 29120
+  },
+  {
+   "name": "AMXCraft",
+   "value": 25785
   },
   {
    "name": "AYAN69",
@@ -166,10 +170,6 @@
   {
    "name": "SomanshBhai",
    "value": 25070
-  },
-  {
-   "name": "AMXCraft",
-   "value": 24934
   },
   {
    "name": ".Y2KJohan1260",
@@ -181,7 +181,7 @@
   },
   {
    "name": "Vexuno_",
-   "value": 20088
+   "value": 20126
   },
   {
    "name": "baap_sukuna",
@@ -196,18 +196,18 @@
    "value": 18546
   },
   {
-   "name": "pihu",
-   "value": 11945
+   "name": "VsgamingplayzOG",
+   "value": 12617
   },
   {
-   "name": "InSaNe",
-   "value": 11263
+   "name": "pihu",
+   "value": 11945
   }
  ],
  "kills": [
   {
    "name": "Mavrity_",
-   "value": 132
+   "value": 147
   },
   {
    "name": "Tanishk_xD",
@@ -215,18 +215,18 @@
   },
   {
    "name": "Ryomen_sukuna",
-   "value": 21
+   "value": 25
   },
   {
    "name": "S1ay2r_",
    "value": 20
   },
   {
-   "name": "NIRAV_X_PVP",
-   "value": 17
+   "name": "WHITE_EYE_0",
+   "value": 20
   },
   {
-   "name": "WHITE_EYE_0",
+   "name": "NIRAV_X_PVP",
    "value": 17
   },
   {
@@ -278,7 +278,15 @@
    "value": 2
   },
   {
+   "name": "kira292987",
+   "value": 2
+  },
+  {
    "name": "manualblade_",
+   "value": 1
+  },
+  {
+   "name": "1TaNJiro1",
    "value": 1
   },
   {
@@ -295,14 +303,6 @@
   },
   {
    "name": "FGaming_y1",
-   "value": 1
-  },
-  {
-   "name": "Mrinmoy_Xd",
-   "value": 1
-  },
-  {
-   "name": "NightMare_OG1",
    "value": 1
   }
  ]
