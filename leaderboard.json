@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:30:32Z",
+ "updated": "2026-12-04T17:27:32Z",
  "economytop": [
   {
    "name": "Tanishk_xD",
@@ -23,7 +23,7 @@
   },
   {
    "name": "FakeGamerGz",
-   "value": 91593000.0
+   "value": 91543000.0
   },
   {
    "name": "arav_plays777",
@@ -104,16 +104,8 @@
  ],
  "playtime": [
   {
-   "name": "Mavrity_",
-   "value": 560751
-  },
-  {
    "name": "Ryomen_sukuna",
    "value": 299267
-  },
-  {
-   "name": "Tanishk_xD",
-   "value": 267108
   },
   {
    "name": "Abdullah5378",
@@ -200,19 +192,19 @@
    "value": 17316
   },
   {
+   "name": "manualblade_",
+   "value": 13700
+  },
+  {
+   "name": "FakeGamerGz",
+   "value": 12742
+  },
+  {
    "name": "pihu",
    "value": 11945
   }
  ],
  "kills": [
-  {
-   "name": "Mavrity_",
-   "value": 158
-  },
-  {
-   "name": "Tanishk_xD",
-   "value": 62
-  },
   {
    "name": "Ryomen_sukuna",
    "value": 26
@@ -238,12 +230,20 @@
    "value": 13
   },
   {
+   "name": "manualblade_",
+   "value": 11
+  },
+  {
    "name": "parvsensi",
    "value": 11
   },
   {
    "name": "XyrussXX",
    "value": 6
+  },
+  {
+   "name": "Mavrity_",
+   "value": 5
   },
   {
    "name": "Taashvi007",
@@ -270,15 +270,15 @@
    "value": 3
   },
   {
-   "name": "manualblade_",
-   "value": 2
-  },
-  {
    "name": "DEATH_KILLER",
    "value": 2
   },
   {
    "name": "pihu",
+   "value": 2
+  },
+  {
+   "name": "FakeGamerGz",
    "value": 2
   },
   {
