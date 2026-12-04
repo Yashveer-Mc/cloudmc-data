@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:22:17Z",
+ "updated": "2026-12-04T08:30:32Z",
  "economytop": [
   {
    "name": "Tanishk_xD",
@@ -7,15 +7,15 @@
   },
   {
    "name": "Mavrity_",
-   "value": 13940433162.52
-  },
-  {
-   "name": "Ryomen_sukuna",
-   "value": 11551755245.32
+   "value": 13940423162.52
   },
   {
    "name": "Abdullah5378",
-   "value": 281741379.36
+   "value": 834216694.36
+  },
+  {
+   "name": "Ryomen_sukuna",
+   "value": 400979701.32
   },
   {
    "name": "kira292987",
@@ -24,6 +24,10 @@
   {
    "name": "FakeGamerGz",
    "value": 91593000.0
+  },
+  {
+   "name": "arav_plays777",
+   "value": 29079990.0
   },
   {
    "name": "WHITE_EYE_0",
@@ -47,7 +51,7 @@
   },
   {
    "name": "ITZLUFFYXD",
-   "value": 9673945.0
+   "value": 9648945.0
   },
   {
    "name": "MrWeak",
@@ -59,7 +63,7 @@
   },
   {
    "name": "SENPAI_BOYS",
-   "value": 6643889.0
+   "value": 6653889.0
   },
   {
    "name": "Aarti",
@@ -86,10 +90,6 @@
    "value": 2002400.0
   },
   {
-   "name": "NIRAV_X_PVP",
-   "value": 1997895.0
-  },
-  {
    "name": "pihu",
    "value": 1493750.0
   },
@@ -105,19 +105,19 @@
  "playtime": [
   {
    "name": "Mavrity_",
-   "value": 548004
+   "value": 560751
   },
   {
    "name": "Ryomen_sukuna",
-   "value": 280406
+   "value": 299267
   },
   {
    "name": "Tanishk_xD",
-   "value": 265823
+   "value": 267108
   },
   {
    "name": "Abdullah5378",
-   "value": 223285
+   "value": 243112
   },
   {
    "name": "ZxDhruvGG",
@@ -129,7 +129,7 @@
   },
   {
    "name": "NIRAV_X_PVP",
-   "value": 87703
+   "value": 89066
   },
   {
    "name": "InfernoXyt",
@@ -148,16 +148,16 @@
    "value": 49077
   },
   {
+   "name": "arav_plays777",
+   "value": 35812
+  },
+  {
    "name": "LumixFlow",
    "value": 34946
   },
   {
-   "name": "arav_plays777",
-   "value": 31812
-  },
-  {
    "name": "Mrinmoy_Xd",
-   "value": 29120
+   "value": 29246
   },
   {
    "name": "AMXCraft",
@@ -177,7 +177,7 @@
   },
   {
    "name": "ITZLUFFYXD",
-   "value": 20319
+   "value": 21036
   },
   {
    "name": "Vexuno_",
@@ -207,7 +207,7 @@
  "kills": [
   {
    "name": "Mavrity_",
-   "value": 155
+   "value": 158
   },
   {
    "name": "Tanishk_xD",
@@ -227,7 +227,7 @@
   },
   {
    "name": "NIRAV_X_PVP",
-   "value": 17
+   "value": 19
   },
   {
    "name": "ZxDhruvGG",
