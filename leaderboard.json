@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:27:32Z",
+ "updated": "2026-12-06T12:41:13Z",
  "economytop": [
   {
    "name": "Tanishk_xD",
@@ -105,7 +105,7 @@
  "playtime": [
   {
    "name": "Ryomen_sukuna",
-   "value": 299267
+   "value": 299438
   },
   {
    "name": "Abdullah5378",
@@ -193,11 +193,11 @@
   },
   {
    "name": "manualblade_",
-   "value": 13700
+   "value": 13770
   },
   {
    "name": "FakeGamerGz",
-   "value": 12742
+   "value": 12834
   },
   {
    "name": "pihu",
@@ -290,6 +290,10 @@
    "value": 1
   },
   {
+   "name": "Elctra",
+   "value": 1
+  },
+  {
    "name": "FROST_FIRE1122",
    "value": 1
   },
@@ -299,10 +303,6 @@
   },
   {
    "name": "arnav_gk",
-   "value": 1
-  },
-  {
-   "name": "FGaming_y1",
    "value": 1
   }
  ]
