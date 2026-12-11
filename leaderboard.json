@@ -1,10 +1,131 @@
 {
- "updated": "2026-12-09T22:24:59Z",
- "economytop": [],
+ "updated": "2026-12-11T20:33:23Z",
+ "economytop": [
+  {
+   "name": "ARVIRUS",
+   "value": 4319381.0
+  },
+  {
+   "name": "69haxx_",
+   "value": 1788832.0
+  },
+  {
+   "name": "KeaThor",
+   "value": 1682968.0
+  },
+  {
+   "name": "Kai4woti_",
+   "value": 1328235.0
+  },
+  {
+   "name": "BestKiller9374",
+   "value": 1088836.0
+  },
+  {
+   "name": "X_v0rp_X",
+   "value": 929650.0
+  },
+  {
+   "name": "JAAT_GAMING_16",
+   "value": 785400.0
+  },
+  {
+   "name": "Nameless5888",
+   "value": 751944.0
+  },
+  {
+   "name": "TExKABIR",
+   "value": 719339.0
+  },
+  {
+   "name": "arman7172",
+   "value": 672400.0
+  },
+  {
+   "name": "PUNJAB_POLICE",
+   "value": 645343.98
+  },
+  {
+   "name": "HT4_Soon3",
+   "value": 618572.0
+  },
+  {
+   "name": "itz_izyaan_playz",
+   "value": 606484.0
+  },
+  {
+   "name": "Moaviahaseeb",
+   "value": 477200.03
+  },
+  {
+   "name": "7haxx_",
+   "value": 436984.0
+  },
+  {
+   "name": "WarriorPlayz__",
+   "value": 351498.0
+  },
+  {
+   "name": "umargamerz",
+   "value": 334034.0
+  },
+  {
+   "name": "Xeni_",
+   "value": 272100.0
+  },
+  {
+   "name": "1haxx_",
+   "value": 267548.0
+  },
+  {
+   "name": "VoidPrince",
+   "value": 254671.0
+  },
+  {
+   "name": "RajuPlayz_",
+   "value": 241052.0
+  },
+  {
+   "name": "Lt3_CPVPGOD",
+   "value": 239071.0
+  },
+  {
+   "name": "WeeKPvpeR_XD",
+   "value": 214808.0
+  },
+  {
+   "name": "3haxx_",
+   "value": 209931.0
+  },
+  {
+   "name": "_Dragon_YT",
+   "value": 206082.0
+  }
+ ],
  "playtime": [
   {
+   "name": "Dark_Warriorz",
+   "value": 3487
+  },
+  {
+   "name": "NotYourNep_",
+   "value": 637
+  },
+  {
+   "name": "SugamGaming",
+   "value": 212
+  },
+  {
    "name": "Tanishk_xD",
-   "value": 628
+   "value": 124
+  },
+  {
+   "name": "YesGeniusGamerz",
+   "value": 78
+  },
+  {
+   "name": "Mrinmoy_Xd",
+   "value": 4
   }
  ],
  "kills": []
