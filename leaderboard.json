@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T10:51:04Z",
+ "updated": "2026-12-13T02:30:27Z",
  "economytop": [
+  {
+   "name": "Mavrity_",
+   "value": 9999999980000.0
+  },
+  {
+   "name": "manualblade_",
+   "value": 99600000.0
+  },
+  {
+   "name": "Tanishk_xD",
+   "value": 10090000.0
+  },
   {
    "name": "ARVIRUS",
    "value": 4319381.0
@@ -88,36 +100,24 @@
   {
    "name": "Lt3_CPVPGOD",
    "value": 239071.0
-  },
-  {
-   "name": "WeeKPvpeR_XD",
-   "value": 214808.0
-  },
-  {
-   "name": "3haxx_",
-   "value": 209931.0
-  },
-  {
-   "name": "_Dragon_YT",
-   "value": 206082.0
   }
  ],
  "playtime": [
   {
    "name": "Tanishk_xD",
-   "value": 7589
+   "value": 11057
+  },
+  {
+   "name": "Mavrity_",
+   "value": 5418
   },
   {
    "name": "Dark_Warriorz",
    "value": 3487
   },
   {
-   "name": "Mavrity_",
-   "value": 1543
-  },
-  {
    "name": "SomanshBhai",
-   "value": 1031
+   "value": 1183
   },
   {
    "name": "NotYourNep_",
@@ -126,6 +126,10 @@
   {
    "name": "chowdhary43",
    "value": 343
+  },
+  {
+   "name": "manualblade_",
+   "value": 219
   },
   {
    "name": "SugamGaming",
@@ -138,6 +142,10 @@
   {
    "name": "Silent_Kiler",
    "value": 65
+  },
+  {
+   "name": "kartikop9988",
+   "value": 49
   },
   {
    "name": "Mrinmoy_Xd",
