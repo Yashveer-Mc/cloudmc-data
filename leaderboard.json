@@ -1,21 +1,13 @@
 {
- "updated": "2026-12-13T02:30:27Z",
+ "updated": "2026-12-13T16:34:14Z",
  "economytop": [
-  {
-   "name": "Mavrity_",
-   "value": 9999999980000.0
-  },
-  {
-   "name": "manualblade_",
-   "value": 99600000.0
-  },
-  {
-   "name": "Tanishk_xD",
-   "value": 10090000.0
-  },
   {
    "name": "ARVIRUS",
    "value": 4319381.0
+  },
+  {
+   "name": "Mavrity_",
+   "value": 2835705.0
   },
   {
    "name": "69haxx_",
@@ -100,57 +92,122 @@
   {
    "name": "Lt3_CPVPGOD",
    "value": 239071.0
+  },
+  {
+   "name": "WeeKPvpeR_XD",
+   "value": 214808.0
+  },
+  {
+   "name": "3haxx_",
+   "value": 209931.0
   }
  ],
  "playtime": [
   {
    "name": "Tanishk_xD",
-   "value": 11057
+   "value": 16552
   },
   {
    "name": "Mavrity_",
-   "value": 5418
+   "value": 14487
+  },
+  {
+   "name": "ZxDhruvGG",
+   "value": 7368
+  },
+  {
+   "name": "SomanshBhai",
+   "value": 4540
+  },
+  {
+   "name": "Elctra",
+   "value": 3725
   },
   {
    "name": "Dark_Warriorz",
    "value": 3487
   },
   {
-   "name": "SomanshBhai",
-   "value": 1183
+   "name": "CreebusMC",
+   "value": 2260
+  },
+  {
+   "name": "badshaaaaaaaaaa3",
+   "value": 2239
+  },
+  {
+   "name": "YesGeniusGamerz",
+   "value": 1958
+  },
+  {
+   "name": "HASHMI09",
+   "value": 1841
+  },
+  {
+   "name": "ITZLUFFYXD",
+   "value": 1834
+  },
+  {
+   "name": "Ryomen_sukuna",
+   "value": 1563
+  },
+  {
+   "name": "InSaNe",
+   "value": 1462
+  },
+  {
+   "name": "NIRAV_X_PVP",
+   "value": 1328
+  },
+  {
+   "name": "starblade67",
+   "value": 1125
+  },
+  {
+   "name": "InfernoXyt",
+   "value": 1014
   },
   {
    "name": "NotYourNep_",
    "value": 637
   },
   {
+   "name": "WonderGamer86",
+   "value": 363
+  },
+  {
    "name": "chowdhary43",
    "value": 343
   },
   {
+   "name": "yashveer2525",
+   "value": 274
+  },
+  {
    "name": "manualblade_",
-   "value": 219
+   "value": 262
   },
   {
    "name": "SugamGaming",
    "value": 212
   },
   {
-   "name": "YesGeniusGamerz",
-   "value": 78
+   "name": "qRogue",
+   "value": 170
   },
   {
-   "name": "Silent_Kiler",
-   "value": 65
+   "name": "Obito_uchiha21",
+   "value": 123
   },
   {
-   "name": "kartikop9988",
-   "value": 49
-  },
-  {
-   "name": "Mrinmoy_Xd",
-   "value": 4
+   "name": "vincyzz_yt",
+   "value": 82
   }
  ],
- "kills": []
+ "kills": [
+  {
+   "name": "Elctra",
+   "value": 4
+  }
+ ]
 }
