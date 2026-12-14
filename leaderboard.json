@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:34:14Z",
+ "updated": "2026-12-14T06:50:02Z",
  "economytop": [
   {
    "name": "ARVIRUS",
@@ -7,7 +7,7 @@
   },
   {
    "name": "Mavrity_",
-   "value": 2835705.0
+   "value": 2662905.0
   },
   {
    "name": "69haxx_",
@@ -66,6 +66,10 @@
    "value": 436984.0
   },
   {
+   "name": "ZxDhruvGG",
+   "value": 382881.0
+  },
+  {
    "name": "WarriorPlayz__",
    "value": 351498.0
   },
@@ -96,24 +100,20 @@
   {
    "name": "WeeKPvpeR_XD",
    "value": 214808.0
-  },
-  {
-   "name": "3haxx_",
-   "value": 209931.0
   }
  ],
  "playtime": [
   {
    "name": "Tanishk_xD",
-   "value": 16552
+   "value": 17317
   },
   {
    "name": "Mavrity_",
-   "value": 14487
+   "value": 15652
   },
   {
    "name": "ZxDhruvGG",
-   "value": 7368
+   "value": 8890
   },
   {
    "name": "SomanshBhai",
@@ -126,6 +126,10 @@
   {
    "name": "Dark_Warriorz",
    "value": 3487
+  },
+  {
+   "name": "yashveer2525",
+   "value": 2260
   },
   {
    "name": "CreebusMC",
@@ -149,7 +153,7 @@
   },
   {
    "name": "Ryomen_sukuna",
-   "value": 1563
+   "value": 1622
   },
   {
    "name": "InSaNe",
@@ -161,11 +165,15 @@
   },
   {
    "name": "starblade67",
-   "value": 1125
+   "value": 1161
   },
   {
    "name": "InfernoXyt",
    "value": 1014
+  },
+  {
+   "name": "ChicKMaXxIng",
+   "value": 726
   },
   {
    "name": "NotYourNep_",
@@ -180,10 +188,6 @@
    "value": 343
   },
   {
-   "name": "yashveer2525",
-   "value": 274
-  },
-  {
    "name": "manualblade_",
    "value": 262
   },
@@ -196,18 +200,18 @@
    "value": 170
   },
   {
-   "name": "Obito_uchiha21",
-   "value": 123
-  },
-  {
-   "name": "vincyzz_yt",
-   "value": 82
+   "name": "parvsensi",
+   "value": 128
   }
  ],
  "kills": [
   {
    "name": "Elctra",
    "value": 4
+  },
+  {
+   "name": "ChicKMaXxIng",
+   "value": 1
   }
  ]
 }
