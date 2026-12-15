@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:56:05Z",
+ "updated": "2026-12-15T22:24:31Z",
  "economytop": [
   {
    "name": "ARVIRUS",
@@ -7,7 +7,7 @@
   },
   {
    "name": "Mavrity_",
-   "value": 2667905.0
+   "value": 2666905.0
   },
   {
    "name": "69haxx_",
@@ -105,19 +105,23 @@
  "playtime": [
   {
    "name": "Mavrity_",
-   "value": 17892
+   "value": 20313
   },
   {
    "name": "Tanishk_xD",
-   "value": 17714
+   "value": 17762
   },
   {
    "name": "ZxDhruvGG",
    "value": 11035
   },
   {
+   "name": "Ryomen_sukuna",
+   "value": 6121
+  },
+  {
    "name": "SomanshBhai",
-   "value": 4573
+   "value": 4681
   },
   {
    "name": "Elctra",
@@ -126,6 +130,10 @@
   {
    "name": "Dark_Warriorz",
    "value": 3487
+  },
+  {
+   "name": "HASHMI09",
+   "value": 3097
   },
   {
    "name": "ITZLUFFYXD",
@@ -148,12 +156,8 @@
    "value": 1958
   },
   {
-   "name": "HASHMI09",
-   "value": 1841
-  },
-  {
-   "name": "Ryomen_sukuna",
-   "value": 1622
+   "name": "vynex_era",
+   "value": 1762
   },
   {
    "name": "InSaNe",
@@ -170,6 +174,10 @@
   {
    "name": "InfernoXyt",
    "value": 1014
+  },
+  {
+   "name": "AYAN69",
+   "value": 848
   },
   {
    "name": "ChicKMaXxIng",
@@ -193,15 +201,7 @@
   },
   {
    "name": "manualblade_",
-   "value": 274
-  },
-  {
-   "name": "SugamGaming",
-   "value": 212
-  },
-  {
-   "name": "qRogue",
-   "value": 170
+   "value": 310
   }
  ],
  "kills": [
