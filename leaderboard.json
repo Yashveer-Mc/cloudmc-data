@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:44:48Z",
+ "updated": "2026-12-19T13:14:38Z",
  "economytop": [
   {
    "name": "ARVIRUS",
@@ -7,7 +7,7 @@
   },
   {
    "name": "Mavrity_",
-   "value": 2666905.0
+   "value": 2656905.0
   },
   {
    "name": "69haxx_",
@@ -105,11 +105,11 @@
  "playtime": [
   {
    "name": "Mavrity_",
-   "value": 21087
+   "value": 22429
   },
   {
    "name": "Tanishk_xD",
-   "value": 17848
+   "value": 18059
   },
   {
    "name": "ZxDhruvGG",
@@ -164,6 +164,10 @@
    "value": 1462
   },
   {
+   "name": "qRogue",
+   "value": 1428
+  },
+  {
    "name": "NIRAV_X_PVP",
    "value": 1328
   },
@@ -198,10 +202,6 @@
   {
    "name": "chowdhary43",
    "value": 343
-  },
-  {
-   "name": "manualblade_",
-   "value": 325
   }
  ],
  "kills": [
