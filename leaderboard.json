@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:14:38Z",
+ "updated": "2026-12-20T08:18:01Z",
  "economytop": [
   {
    "name": "ARVIRUS",
@@ -156,16 +156,16 @@
    "value": 1958
   },
   {
+   "name": "qRogue",
+   "value": 1803
+  },
+  {
    "name": "vynex_era",
    "value": 1762
   },
   {
    "name": "InSaNe",
    "value": 1462
-  },
-  {
-   "name": "qRogue",
-   "value": 1428
   },
   {
    "name": "NIRAV_X_PVP",
