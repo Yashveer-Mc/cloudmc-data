@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:59:55Z",
+ "updated": "2026-12-24T09:00:37Z",
  "economytop": [
   {
    "name": "ARVIRUS",
@@ -176,6 +176,10 @@
    "value": 1328
   },
   {
+   "name": "RAVAGE_PLAYZ",
+   "value": 1180
+  },
+  {
    "name": "starblade67",
    "value": 1161
   },
@@ -186,10 +190,6 @@
   {
    "name": "AYAN69",
    "value": 975
-  },
-  {
-   "name": "RAVAGE_PLAYZ",
-   "value": 872
   },
   {
    "name": "ChicKMaXxIng",
